@@ -1,20 +1,20 @@
 {
-  "name": "copyparty",
-  "package": "copyparty",
-  "version": "1.0.0",
-  "title": "مكتبة copyparty — مكتبة copyparty للغة APL للغة APL",
-  "description": "مكتبة copyparty للغة APL. كلمات عربية للغة APL تلف حزمة copyparty.",
-  "entry": "copyparty_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "copyparty"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "copyparty"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-copyparty"
+ "name": "copyparty",
+ "package": "copyparty",
+ "version": "1.0.0",
+ "title": "مكتبة copyparty للغة APL",
+ "description": "مكتبة copyparty للغة APL. كلمات عربية للغة APL تلف حزمة copyparty.",
+ "entry": "copyparty_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "copyparty"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "copyparty"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-copyparty"
 }
