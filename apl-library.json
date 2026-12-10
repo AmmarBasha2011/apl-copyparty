@@ -3,7 +3,7 @@
  "package": "copyparty",
  "version": "1.0.0",
  "title": "مكتبة copyparty للغة APL",
- "description": "مكتبة copyparty للغة APL. كلمات عربية للغة APL تلف حزمة copyparty.",
+ "description": "خادم ملفات محمول بأسماء عربية: رفع قابل للاستكمال، وWebDAV وSFTP، وإدارة الصلاحيات.",
  "entry": "copyparty_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
